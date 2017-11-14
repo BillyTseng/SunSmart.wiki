@@ -1,4 +1,9 @@
-# Requirements (ECE 413 and 513)
+# Todo List
+* Uses two tildes(~~Done~~) to scratch the done item.
+* Strong emphasis, aka bold, with **asterisks** or __underscores__ to represent the ongoing item.
+* The ongoing items should put on open issues.
+
+### Requirements (ECE 413 and 513)
 * A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.
 * A user should be able to update any of their account information.
 * A user should be able to replace a device with a new device in their account.
@@ -20,8 +25,8 @@
 * You may use open source JavaScript libraries.
 * You may use open source CSS libraries.
 
-# Requirements (ECE 513 Only)
-* Your server must support both HTTP and HTTPS.
+### Requirements (ECE 513 Only)
+* __Your server must support both HTTP and HTTPS.__ Billy
 * The web application must use email verification when a user creates an account.
 * You must implement a public third-party API that allows users to request average UV exposure by at least two different methods (e.g., ZIP code). 
 * The public API should require an APIKEY, which must be unique to users. API users may be distinct from SunSmart users.
