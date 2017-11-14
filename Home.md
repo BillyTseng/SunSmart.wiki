@@ -26,7 +26,7 @@
 * You may use open source CSS libraries.
 
 ### Requirements (ECE 513 Only)
-* __Your server must support both HTTP and HTTPS.__ Billy
+* __Your server must support both HTTP and HTTPS.__ --> Billy
 * The web application must use email verification when a user creates an account.
 * You must implement a public third-party API that allows users to request average UV exposure by at least two different methods (e.g., ZIP code). 
 * The public API should require an APIKEY, which must be unique to users. API users may be distinct from SunSmart users.
