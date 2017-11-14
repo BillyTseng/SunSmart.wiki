@@ -1,0 +1,28 @@
+# Requirements (ECE 413 and 513)
+* A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.
+* A user should be able to update any of their account information.
+* A user should be able to replace a device with a new device in their account.
+* The IoT device should aggregate the amount of UV exposure.
+* The IoT device should transmit the aggregated UV exposure and current location to the server at least once every 10 minutes. If the WiFi connection is not available, the IoT device should locally store the data for up to 24 hours and submit the data when later connected.
+* The server should require an APIKEY from the IoT device or posting UV exposure and GPS location.
+* The web application should have a navigation menu.
+* The web application should use responsive design to be viewable on desktops, tablets, and smartphones.
+* The web application should allow a user to specify when they have applied sunscreen. The aggregated UV exposure should account for the application of sunscreen, including the type of sunscreen used.
+* Your server must be implemented using Node.js, Express, and MongoDB.
+* Your server’s endpoints must use RESTful APIs. Each endpoint must have accompanying documentation that describes the behavior, the expected parameters, and responses.
+* The web application should include a weather forecast including UV index for at least the next three days.  Your server should use a third-party API to acquire this information.
+* Access to the web application should be controlled using token-based authentication.
+* A user should be provided with an alert both on the IoT device and the web application. The specific alerts can be defined by your group.
+* The web application should allow a user to view their own UV exposure in a visually appealing format.
+* The web application should allow a user to view UV data within their area.
+* The web application should provide educational information to the user (e.g., health tips, news article).
+* You may use additional third-party APIs.
+* You may use open source JavaScript libraries.
+* You may use open source CSS libraries.
+
+# Requirements (ECE 513 Only)
+* Your server must support both HTTP and HTTPS.
+* The web application must use email verification when a user creates an account.
+* You must implement a public third-party API that allows users to request average UV exposure by at least two different methods (e.g., ZIP code). 
+* The public API should require an APIKEY, which must be unique to users. API users may be distinct from SunSmart users.
+* A web page for the public API should provide details for how to use the API, and provide a method for a user to request an APIKEY.
