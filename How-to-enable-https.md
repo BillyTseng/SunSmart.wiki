@@ -1,3 +1,7 @@
+# Domain name
+Head to https://www.duckdns.org/ to get a domain name.
+Because of [certbot](https://certbot.eff.org/#ubuntuxenial-other) not support ec2 directly for the safety reason. [Here](https://community.letsencrypt.org/t/policy-forbids-issuing-for-name-on-amazon-ec2-domain/12692/4) is the specific explanation.
+
 # Generate certificate
 ### Install certbot
 ```
