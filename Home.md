@@ -26,7 +26,7 @@
 * The web application should provide educational information to the user (e.g., health tips, news article).
 * You may use additional third-party APIs.
 
-
+....
 ### Requirements (ECE 513 Only)
 * ~~Your server must support both HTTP and HTTPS.~~ --> Billy
 * The web application must use email verification when a user creates an account.
