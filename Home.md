@@ -8,7 +8,7 @@
 * You may use open source JavaScript libraries.
 * You may use open source CSS libraries.
 ### Requirements (ECE 413 and 513)
-* A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.
+* __A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.__ ---> Billy
 * A user should be able to update any of their account information.
 * A user should be able to replace a device with a new device in their account.
 * The IoT device should aggregate the amount of UV exposure.
