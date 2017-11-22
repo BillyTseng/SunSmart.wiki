@@ -10,7 +10,7 @@
 * The web application should use responsive design to be viewable on desktops, tablets, and smartphones.
 
 ### Requirements (ECE 413 and 513)
-* __A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.__ ---> Billy
+* ~~__A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.__~~ ---> Billy 11/22
 * A user should be able to update any of their account information.
 * A user should be able to replace a device with a new device in their account.
 * The IoT device should aggregate the amount of UV exposure.
@@ -28,7 +28,7 @@
 * You may use additional third-party APIs.
 
 ### Requirements (ECE 513 Only)
-* ~~Your server must support both HTTP and HTTPS.~~ --> Billy
+* ~~__Your server must support both HTTP and HTTPS.__~~ --> Billy 11/14
 * The web application must use email verification when a user creates an account.
 * You must implement a public third-party API that allows users to request average UV exposure by at least two different methods (e.g., ZIP code). 
 * The public API should require an APIKEY, which must be unique to users. API users may be distinct from SunSmart users.
