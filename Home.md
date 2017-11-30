@@ -15,7 +15,7 @@
 * ~~__A user should be able to replace a device with a new device in their account.__~~ ---> Billy 11/26
 * The IoT device should aggregate the amount of UV exposure.
 * The IoT device should transmit the aggregated UV exposure and current location to the server at least once every 10 minutes. If the WiFi connection is not available, the IoT device should locally store the data for up to 24 hours and submit the data when later connected.
-* The server should require an APIKEY from the IoT device or post UV exposure and GPS location.
+* ~~__The server should require an APIKEY from the IoT device or post UV exposure and GPS location.__~~ Billy 11/30
 * The web application should have a navigation menu.
 * The web application should allow a user to specify when they have applied sunscreen. The aggregated UV exposure should account for the application of sunscreen, including the type of sunscreen used.
 * Your server’s endpoints must use RESTful APIs. Each endpoint must have accompanying documentation that describes the behavior, the expected parameters, and responses.
