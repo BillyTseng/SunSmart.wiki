@@ -29,7 +29,7 @@
 
 ### Requirements (ECE 513 Only)
 * ~~__Your server must support both HTTP and HTTPS.__~~ ---> Billy 11/14
-* ~~__The web application must use email verification when a user creates an account.__~~ ---> Billy
+* __The web application must use email verification when a user creates an account.__ ---> Billy
 * You must implement a public third-party API that allows users to request average UV exposure by at least two different methods (e.g., ZIP code). 
 * The public API should require an APIKEY, which must be unique to users. API users may be distinct from SunSmart users.
 * A web page for the public API should provide details for how to use the API, and provide a method for a user to request an APIKEY.
