@@ -25,7 +25,7 @@
 * The web application should allow a user to view their own UV exposure in a visually appealing format.
 * The web application should allow a user to view UV data within their area.
 * The web application should provide educational information to the user (e.g., health tips, news article).
-* __You may use additional third-party APIs.__ ---> Billy
+* __You may use additional third-party APIs.__ ---> Billy Google Map
 
 ### Requirements (ECE 513 Only)
 * ~~__Your server must support both HTTP and HTTPS.__~~ ---> Billy 11/14
