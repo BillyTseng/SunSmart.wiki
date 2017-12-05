@@ -7,6 +7,7 @@
 * Your server must be implemented using Node.js, Express, and MongoDB.
 * You may use open source JavaScript libraries.
 * You may use open source CSS libraries.
+* Access to the web application should be controlled using token-based authentication.
 * The web application should use responsive design to be viewable on desktops, tablets, and smartphones.
 * Your server’s endpoints must use RESTful APIs. Each endpoint must have accompanying documentation that describes the behavior, the expected parameters, and responses.
 
@@ -20,7 +21,6 @@
 * The web application should have a navigation menu.
 * The web application should allow a user to specify when they have applied sunscreen. The aggregated UV exposure should account for the application of sunscreen, including the type of sunscreen used.
 * __The web application should include a weather forecast including UV index for at least the next three days.  Your server should use a third-party API to acquire this information.__ ---> Billy
-* Access to the web application should be controlled using token-based authentication.
 * A user should be provided with an alert both on the IoT device and the web application. The specific alerts can be defined by your group.
 * The web application should allow a user to view their own UV exposure in a visually appealing format.
 * The web application should allow a user to view UV data within their area.
