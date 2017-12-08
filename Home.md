@@ -17,15 +17,14 @@
 * A user should be provided with an alert both on the IoT device and the web application. The specific alerts can be defined by your group.
   * an alert on the IoT device.
   * __an alert on the web application.__ ---> Billy
+* The web application should allow a user to specify when they have applied sunscreen. The aggregated UV exposure should account for the application of sunscreen, including the type of sunscreen used.
 * ~~__A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.__~~ ---> Billy 11/22
 * ~~__A user should be able to update any of their account information.__~~ ---> Billy 11/23
 * ~~__A user should be able to replace a device with a new device in their account.__~~ ---> Billy 11/26
 * ~~__The server should require an APIKEY from the IoT device or post UV exposure and GPS location.__~~ ---> Billy 11/30
 * ~~__The web application should have a navigation menu.__~~ ---> Billy 12/7
-* The web application should allow a user to specify when they have applied sunscreen. The aggregated UV exposure should account for the application of sunscreen, including the type of sunscreen used.
 * ~~__The web application should include a weather forecast including UV index for at least the next three days.  Your server should use a third-party API to acquire this information.__~~ ---> Billy 12/7
-* A user should be provided with an alert both on the IoT device and the web application. The specific alerts can be defined by your group.
-* The web application should allow a user to view their own UV exposure in a visually appealing format.
+* ~~__The web application should allow a user to view their own UV exposure in a visually appealing format.__~~ ---> Billy 12/6 Google Map
 * ~~__The web application should allow a user to view UV data within their area.__~~ ---> Billy 12/6 Google Map
 * ~~__The web application should provide educational information to the user (e.g., health tips, news article).__~~ ---> Billy 12/8
 * ~~__You may use additional third-party APIs.__~~ ---> Billy 12/6 Google Map
