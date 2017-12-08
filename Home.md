@@ -23,7 +23,7 @@
 * ~~__The web application should include a weather forecast including UV index for at least the next three days.  Your server should use a third-party API to acquire this information.__~~ ---> Billy 12/7
 * A user should be provided with an alert both on the IoT device and the web application. The specific alerts can be defined by your group.
 * The web application should allow a user to view their own UV exposure in a visually appealing format.
-* The web application should allow a user to view UV data within their area. 
+* ~~__The web application should allow a user to view UV data within their area.__~~ ---> Billy 12/6 Google Map
 * The web application should provide educational information to the user (e.g., health tips, news article).
 * ~~__You may use additional third-party APIs.__~~ ---> Billy 12/6 Google Map
 
