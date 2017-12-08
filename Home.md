@@ -9,7 +9,6 @@
 * You may use open source CSS libraries.
 * Access to the web application should be controlled using token-based authentication.
 * The web application should use responsive design to be viewable on desktops, tablets, and smartphones.
-* Your server’s endpoints must use RESTful APIs. Each endpoint must have accompanying documentation that describes the behavior, the expected parameters, and responses.
 
 ### Requirements (ECE 413 and 513)
 * The IoT device should aggregate the amount of UV exposure.
@@ -18,6 +17,7 @@
   * an alert on the IoT device.
   * __an alert on the web application.__ ---> Billy
 * The web application should allow a user to specify when they have applied sunscreen. The aggregated UV exposure should account for the application of sunscreen, including the type of sunscreen used.
+* Your server’s endpoints must use RESTful APIs. Each endpoint must have accompanying documentation that describes the behavior, the expected parameters, and responses.
 * ~~__A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.__~~ ---> Billy 11/22
 * ~~__A user should be able to update any of their account information.__~~ ---> Billy 11/23
 * ~~__A user should be able to replace a device with a new device in their account.__~~ ---> Billy 11/26
