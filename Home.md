@@ -15,7 +15,7 @@
 * The IoT device should transmit the aggregated UV exposure and current location to the server at least once every 10 minutes. If the WiFi connection is not available, the IoT device should locally store the data for up to 24 hours and submit the data when later connected.
 * A user should be provided with an alert both on the IoT device and the web application. The specific alerts can be defined by your group.
   * an alert on the IoT device.
-  * __an alert on the web application.__ ---> Billy 12/8
+  * ~~__an alert on the web application.__~~ ---> Billy 12/8
 * The web application should allow a user to specify when they have applied sunscreen. The aggregated UV exposure should account for the application of sunscreen, including the type of sunscreen used.
 * Your server’s endpoints must use RESTful APIs. Each endpoint must have accompanying documentation that describes the behavior, the expected parameters, and responses.
 * ~~__A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.__~~ ---> Billy 11/22
