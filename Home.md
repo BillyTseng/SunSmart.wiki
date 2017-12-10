@@ -17,7 +17,7 @@
   * an alert on the IoT device.
   * ~~__an alert on the web application.__~~ ---> Billy 12/8
 * The web application should allow a user to specify when they have applied sunscreen. The aggregated UV exposure should account for the application of sunscreen, including the type of sunscreen used.
-* Your server’s endpoints must use RESTful APIs. Each endpoint must have accompanying documentation that describes the behavior, the expected parameters, and responses.
+* Your server’s endpoints must use RESTful APIs. Each endpoint must have accompanying documentation that describes the behavior, the expected parameters, and responses.  ---> Bozhi Liu processing
 * ~~__A user must be able to create an account, using an email address as the username and a strong password, and register at least one device with their account.__~~ ---> Billy 11/22
 * ~~__A user should be able to update any of their account information.__~~ ---> Billy 11/23
 * ~~__A user should be able to replace a device with a new device in their account.__~~ ---> Billy 11/26
