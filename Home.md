@@ -10,7 +10,7 @@
 * Access to the web application should be controlled using token-based authentication.
 * The web application should use responsive design to be viewable on desktops, tablets, and smartphones.
 
-### Requirements (ECE 413 and 513)
+### Requirements 1
 * The IoT device should aggregate the amount of UV exposure.
 * The IoT device should transmit the aggregated UV exposure and current location to the server at least once every 10 minutes. If the WiFi connection is not available, the IoT device should locally store the data for up to 24 hours and submit the data when later connected.
 * A user should be provided with an alert both on the IoT device and the web application. The specific alerts can be defined by your group.
@@ -29,7 +29,7 @@
 * ~~__The web application should provide educational information to the user (e.g., health tips, news article).__~~ ---> Billy 12/8
 * ~~__You may use additional third-party APIs.__~~ ---> Billy 12/6 Google Map
 
-### Requirements (ECE 513 Only)
+### Requirements 2
 * ~~__Your server must support both HTTP and HTTPS.__~~ ---> Billy 11/14
 * ~~__The web application must use email verification when a user creates an account.__~~ ---> Billy 12/4
 * __You must implement a public third-party API that allows users to request average UV exposure by at least two different methods (e.g., ZIP code).__ ---> chien hsun processing
